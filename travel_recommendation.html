@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBloom</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+            background-color: #111;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #222;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        nav .links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav .search-box {
+            display: flex;
+            align-items: center;
+        }
+
+        nav input[type="text"] {
+            padding: 5px;
+            border: none;
+            border-radius: 3px;
+        }
+
+        nav button {
+            margin-left: 5px;
+            padding: 6px 10px;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            background-color: teal;
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 50px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            margin: 0;
+        }
+
+        .hero p {
+            max-width: 500px;
+            margin: 20px 0;
+        }
+
+        .hero button {
+            background-color: teal;
+            padding: 10px 20px;
+            border: none;
+            font-size: 16px;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Social Icons */
+        .social-icons {
+            position: fixed;
+            top: 50%;
+            left: 10px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .social-icons a {
+            margin: 10px 0;
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        /* Results Section */
+        #results {
+            padding: 20px;
+            background-color: #333;
+        }
+
+        /* Card Styling */
+        .card {
+            background-color: #444;
+            margin: 15px 0;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .card img.card-img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 5px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            margin: 0 0 10px 0;
+        }
+
+        .card p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="links">
+            <a href="travel_recommendation.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Enter a destination or keyword">
+            <button onclick="searchRecommendations()">Search</button>
+            <button onclick="clearResults()">Clear</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>EXPLORE <br>DREAM <br>DESTINATION</h1>
+        <p>It encourages exploration of unfamiliar territories, embracing diverse cultures and landscapes,
+           while pursuing the desired destination that captivates the heart and ignites a sense of wonder.</p>
+        <button>BOOK NOW</button>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+        <a href="#">🐦</a>
+        <a href="#">📘</a>
+        <a href="#">▶️</a>
+    </div>
+
+    <!-- Results Section -->
+    <div id="results"></div>
+
+    <!-- External JS file -->
+    <script src="travel_recommendation.js"></script>
+
+</body>
+</html>
